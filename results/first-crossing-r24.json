@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "max_length": 24,
+  "arithmetic": "exact integers",
+  "word_order": "forward: a_1 is applied first",
+  "map": "S: x -> (3*x+1)/2^a, with a the exact 2-adic valuation",
+  "affine_convention": "3^r*x = 2^A*y + C; C_new = 3*C - 2^A",
+  "candidate_filter": "j >= 0, 4*j < 3*B; then x > 0, integer x, exact odd trajectory",
+  "scope": "Finite verification using the overshoot lemma; not a general proof. Q-domain conditions are not imposed.",
+  "totals": {
+    "first_crossing_words": 26161,
+    "formal_overshoot_candidates": 78451,
+    "positive_start_candidates": 53911,
+    "positive_integer_candidates": 1,
+    "exact_odd_trajectory_candidates": 1,
+    "nontrivial_exact_non_descent_candidates": 0
+  },
+  "by_first_crossing_length": [
+    {
+      "length": 1,
+      "first_crossing_words": 1,
+      "formal_overshoot_candidates": 1,
+      "positive_start_candidates": 1,
+      "positive_integer_candidates": 1,
+      "exact_odd_trajectory_candidates": 1,
+      "nontrivial_exact_non_descent_candidates": 0
+    },
+    {
+      "length": 3,
+      "first_crossing_words": 1,
+      "formal_overshoot_candidates": 1,
+      "positive_start_candidates": 1,
+      "positive_integer_candidates": 0,
+      "exact_odd_trajectory_candidates": 0,
+      "nontrivial_exact_non_descent_candidates": 0
+    },
+    {
+      "length": 5,
+      "first_crossing_words": 2,
+      "formal_overshoot_candidates": 2,
+      "positive_start_candidates": 2,
+      "positive_integer_candidates": 0,
+      "exact_odd_trajectory_candidates": 0,
+      "nontrivial_exact_non_descent_candidates": 0
+    },
+    {
+      "length": 8,
+      "first_crossing_words": 5,
+      "formal_overshoot_candidates": 10,
+      "positive_start_candidates": 5,
+      "positive_integer_candidates": 0,
+      "exact_odd_trajectory_candidates": 0,
+      "nontrivial_exact_non_descent_candidates": 0
+    },
+    {
+      "length": 10,
+      "first_crossing_words": 19,
+      "formal_overshoot_candidates": 38,
+      "positive_start_candidates": 26,
+      "positive_integer_candidates": 0,
+      "exact_odd_trajectory_candidates": 0,
+      "nontrivial_exact_non_descent_candidates": 0
+    },
+    {
+      "length": 13,
+      "first_crossing_words": 66,
+      "formal_overshoot_candidates": 198,
+      "positive_start_candidates": 101,
+      "positive_integer_candidates": 0,
+      "exact_odd_trajectory_candidates": 0,
+      "nontrivial_exact_non_descent_candidates": 0
+    },
+    {
+      "length": 15,
+      "first_crossing_words": 293,
+      "formal_overshoot_candidates": 879,
+      "positive_start_candidates": 560,
+      "positive_integer_candidates": 0,
+      "exact_odd_trajectory_candidates": 0,
+      "nontrivial_exact_non_descent_candidates": 0
+    },
+    {
+      "length": 17,
+      "first_crossing_words": 1144,
+      "formal_overshoot_candidates": 3432,
+      "positive_start_candidates": 2275,
+      "positive_integer_candidates": 0,
+      "exact_odd_trajectory_candidates": 0,
+      "nontrivial_exact_non_descent_candidates": 0
+    },
+    {
+      "length": 20,
+      "first_crossing_words": 4308,
+      "formal_overshoot_candidates": 12924,
+      "positive_start_candidates": 8519,
+      "positive_integer_candidates": 0,
+      "exact_odd_trajectory_candidates": 0,
+      "nontrivial_exact_non_descent_candidates": 0
+    },
+    {
+      "length": 22,
+      "first_crossing_words": 20322,
+      "formal_overshoot_candidates": 60966,
+      "positive_start_candidates": 42421,
+      "positive_integer_candidates": 0,
+      "exact_odd_trajectory_candidates": 0,
+      "nontrivial_exact_non_descent_candidates": 0
+    }
+  ],
+  "positive_integer_candidates": [
+    {
+      "word": [
+        2
+      ],
+      "length": 1,
+      "total_cost_A": 2,
+      "affine_C": -1,
+      "balance_B": 1,
+      "overshoot_j": 0,
+      "start": 1,
+      "end": 1,
+      "exact_odd_trajectory": true,
+      "states": [
+        1,
+        1
+      ]
+    }
+  ]
+}
